@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Snake Game</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee+Inline&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="game-title">SNAKE FLOURISH</h1>
+
+        <div class="difficulty-select">
+            <input type="radio" id="easy" name="difficulty" value="150" checked>
+            <label for="easy">Easy</label>
+            <input type="radio" id="medium" name="difficulty" value="100">
+            <label for="medium">Medium</label>
+            <input type="radio" id="hard" name="difficulty" value="70">
+            <label for="hard">Hard</label>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div id="score">Score: 0</div>
+        
+        <button id="startButton">Start Game</button>
+        <div id="message">Select difficulty and press 'Start Game'.</div>
+
+        <div class="mobile-controls">
+            <button class="control-btn" data-direction="ArrowUp">⬆️</button>
+            <div class="mid-row">
+                <button class="control-btn" data-direction="ArrowLeft">⬅️</button>
+                <button class="control-btn" data-direction="ArrowRight">➡️</button>
+            </div>
+            <button class="control-btn" data-direction="ArrowDown">⬇️</button>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
